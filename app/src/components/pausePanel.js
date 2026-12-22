@@ -11,7 +11,7 @@
 import { getState } from "../store/store.js";
 import * as caseRepo from "../db/caseRepo.js";
 import * as transactionRepo from "../db/transactionRepo.js";
-import { exportEncrypted, exportPlain, triggerJsonDownload } from "../crypto/exportImport.js";
+import { exportEncrypted, exportPlain, triggerJsonDownload, backupFileName } from "../crypto/exportImport.js";
 import { openExportOptionsModal } from "./modal.js";
 import { pauseHtml } from "./flow.js";
 
@@ -87,7 +87,6 @@ export function bindPausePanel(container, reclaimCase) {
       transactions: await transactionRepo.getByProfileId(profile.profileId),
     };
     const fileJson = choice.encrypt ? await exportEncrypted(payload, choice.passphrase) : exportPlain(payload);
-    const date = new Date().toISOString().slice(0, 10);
-    triggerJsonDownload(fileJson, `DivRebound_${COUNTRY_FILE[reclaimCase.targetCountry] ?? reclaimCase.targetCountry}_${date}.divrebound.json`);
+    triggerJsonDownload(fileJson, backupFileName(`DivRebound_${COUNTRY_FILE[reclaimCase.targetCountry] ?? reclaimCase.targetCountry}`));
   });
 }

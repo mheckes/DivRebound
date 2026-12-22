@@ -104,6 +104,15 @@ export async function importEncrypted(fileJson, passphrase) {
   return JSON.parse(new TextDecoder().decode(plaintextBuf));
 }
 
+/**
+ * Dateiname einer Sicherung: "20261222_<name>.divrebound.json". Das Datum steht
+ * vorn, damit mehrere Stände im Ordner nach Tag sortiert sind (Ortszeit, nicht UTC).
+ */
+export function backupFileName(name, now = new Date()) {
+  const date = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map((n) => String(n).padStart(2, "0")).join("");
+  return `${date}_${name}.divrebound.json`;
+}
+
 export function triggerJsonDownload(json, fileName) {
   const blob = new Blob([JSON.stringify(json, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);

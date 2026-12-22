@@ -16,6 +16,7 @@ import {
   importPlain,
   isEncryptedFile,
   triggerJsonDownload,
+  backupFileName,
 } from "../crypto/exportImport.js";
 import { openPassphraseModal, openExportOptionsModal, openInfoModal } from "./modal.js";
 import { legalLinks } from "../config/siteLinks.js";
@@ -141,7 +142,7 @@ export function renderSidebar(container) {
     const transactions = await transactionRepo.getByProfileId(current.profileId);
     const payload = { investorProfiles: [current], reclaimCases: cases, transactions };
     const fileJson = choice.encrypt ? await exportEncrypted(payload, choice.passphrase) : exportPlain(payload);
-    triggerJsonDownload(fileJson, `${current.residence.lastName || "divrebound"}.divrebound.json`);
+    triggerJsonDownload(fileJson, backupFileName(current.residence.lastName || "divrebound"));
   });
 
   const loadInput = container.querySelector(".sidebar-load-input");
