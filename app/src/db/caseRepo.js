@@ -87,7 +87,7 @@ export function createSwedishCaseData() {
   };
 }
 
-export async function createCase(profile, targetCountry) {
+export async function createCase(profile, targetCountry, disclaimer) {
   const now = new Date().toISOString();
   const { residence, bank } = profile;
 
@@ -118,6 +118,8 @@ export async function createCase(profile, targetCountry) {
     distributions: [],
     submissionChunks: [],
     generatedDocuments: [],
+    /** bestätigte Hinweise vor dem Start: { version, acceptedAt } */
+    disclaimer,
     createdAt: now,
     updatedAt: now,
   };
