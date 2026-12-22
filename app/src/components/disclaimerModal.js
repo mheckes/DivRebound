@@ -3,12 +3,12 @@
 // aktiv zustimmen; bei Abbruch entsteht kein Antrag.
 
 /** Bei inhaltlichen Textänderungen hochsetzen, wird beim Antrag gespeichert */
-export const DISCLAIMER_VERSION = "2026-12-22";
+export const DISCLAIMER_VERSION = "2026-12-22.2";
 
 const SECTIONS = [
   {
     title: "Du bist verantwortlich",
-    text: "DivRebound ist ein zusätzliches Hilfsmittel, mit dem du ausländische Quellensteuer selbständig und eigenverantwortlich zurückforderst. Du prüfst, unterschreibst und stellst den Antrag selbst. Eine Steuerberatung ersetzt DivRebound nicht.",
+    text: "DivRebound ist ein zusätzliches Hilfsmittel, mit dem du ausländische Quellensteuer selbständig und eigenverantwortlich zurückforderst. Du prüfst, unterschreibst und stellst den Antrag selbst.",
   },
   {
     title: "Angaben können sich ändern",
