@@ -249,7 +249,7 @@ export function mountDividendUpload(container, reclaimCase, options) {
           <tbody>
             ${
               distributions.length === 0
-                ? `<tr><td colspan="${cols}" style="text-align:center;color:var(--muted);padding:24px;">Noch keine Abrechnungen hochgeladen.</td></tr>`
+                ? `<tr><td colspan="${cols}" style="text-align:center;color:var(--muted);padding:40px 24px;">Noch keine Abrechnungen hochgeladen.</td></tr>`
                 : groups
                     .map((g) => {
                       const badge = options.groupBadge?.(g, g.distributions.filter((d) => isEligible(d, corridor, { residenceCountry: residence() }))) ?? "";

@@ -108,6 +108,10 @@
   top: calc(100% + 9px);
   left: 0;
   width: 200px;
+  /* th vererbt nowrap: ohne Umbruch ragt der Text aus der Blase und erzeugt
+     (auch unsichtbar) eine Scrollbar unter der Tabelle */
+  white-space: normal;
+  text-align: left;
   background: var(--charcoal);
   color: #fff;
   font-family: var(--font-body);

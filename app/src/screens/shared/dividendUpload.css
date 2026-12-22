@@ -32,6 +32,12 @@
 #divrebound-app .du-date-cell:has(.du-row-note) {
   min-width: 210px;
 }
+/* Hinweis schmaler umbrechen, damit die Tabelle ohne Scrollen passt */
+@media (max-width: 1360px) {
+  #divrebound-app .du-date-cell:has(.du-row-note) {
+    min-width: 130px;
+  }
+}
 #divrebound-app .du-row-note {
   font-size: var(--t-hint);
   color: var(--muted);
