@@ -19,9 +19,11 @@ E-Mail: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#109;&#97;&#116;&#116;
 
 ## Hosting über GitHub Pages
 
-Website und Assistent werden über GitHub Pages ausgeliefert. Anbieter ist GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Verbindungsdaten, insbesondere deine IP-Adresse, den Zeitpunkt des Aufrufs, die aufgerufene Seite und Angaben zu deinem Browser. Das ist nötig, um die Seiten auszuliefern und die Sicherheit des Dienstes zu gewährleisten. Auf diese Protokolle habe ich keinen Zugriff.
+Website und Assistent werden über GitHub Pages ausgeliefert. Anbieter ist GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, in der EU GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Verbindungsdaten, insbesondere deine IP-Adresse, den Zeitpunkt des Aufrufs, die aufgerufene Seite und Angaben zu deinem Browser. Das ist nötig, um die Seiten auszuliefern. Deine IP-Adresse protokolliert und speichert GitHub außerdem zu Sicherheitszwecken. Eine genaue Speicherdauer nennt GitHub nicht. Auf diese Protokolle habe ich keinen Zugriff.
 
-Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei können Daten in die USA übermittelt werden. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert, für die USA besteht damit ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Details: [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+Die Verbindung zur Website und zum Assistenten ist per HTTPS (TLS) verschlüsselt.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei können Daten in die USA übermittelt werden. GitHub nimmt nach eigenen Angaben am EU-US Data Privacy Framework teil, für zertifizierte Unternehmen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Details: [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Verarbeitung im DivRebound-Assistenten
 
@@ -33,11 +35,13 @@ Die Speicherung auf deinem Gerät ist unbedingt erforderlich, damit der Assisten
 
 ## Feedback in der Beta-Phase
 
-Im Assistenten kannst du über „Feedback geben“ oder „Feedback zu diesem Schritt“ freiwillig eine Rückmeldung senden. Übertragen werden nur die Angaben, die du im Feedback-Fenster siehst und einträgst (Art der Rückmeldung, dein Text, eine ggf. markierte Textstelle und, falls angegeben, deine E-Mail-Adresse), sowie automatisch der Name des aktuellen Bildschirms, die Version des Assistenten, Browserinformationen (User-Agent) und der Zeitpunkt. Persönliche Daten aus deinem Profil sowie Finanz- und Steuerdaten aus deinen Fällen werden nicht übertragen.
+Im Assistenten kannst du über „Feedback geben“ oder „Feedback zu diesem Schritt“ freiwillig eine Rückmeldung senden. Übertragen werden nur die Angaben, die du im Feedback-Fenster siehst und einträgst (Art der Rückmeldung, dein Text, eine ggf. markierte Textstelle und, falls angegeben, deine E-Mail-Adresse), sowie automatisch der Name und Seitenpfad des aktuellen Bildschirms, die Version des Assistenten, Browserinformationen (User-Agent) und der Zeitpunkt. Bist du gerade in einem Antrag, gehören zum Namen des Bildschirms auch das Land und die Jahre der Ausschüttungen, zum Beispiel „Dänemark 2024–2025“.
 
-Für den Versand nutze ich den Dienst Formspree (Formspree, Inc., USA) als Auftragsverarbeiter. Formspree empfängt die Rückmeldung, verarbeitet dabei technisch bedingt deine IP-Adresse und leitet die Meldung per E-Mail an mich weiter. Die Übermittlung in die USA ist durch die EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO) abgesichert, die Teil des Auftragsverarbeitungsvertrags mit Formspree sind. Die weitergeleitete Meldung landet in meinem E-Mail-Postfach bei Google (siehe „E-Mail-Postfach“).
+Andere Angaben aus deinem Profil und deinen Anträgen, etwa Name, Steuer-ID, Bankverbindung oder Beträge, werden nicht automatisch übertragen. Sie sind nur enthalten, wenn du sie selbst einträgst oder als Textstelle markierst. Eine markierte Textstelle kannst du vor dem Senden ändern oder löschen.
 
-Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt darin, DivRebound anhand deiner Rückmeldungen zu verbessern und dir bei Rückfragen antworten zu können. Die E-Mail-Adresse nutze ich nur für Rückfragen zu deinem Feedback. Rückmeldungen lösche ich, sobald sie bearbeitet sind, spätestens nach 12 Monaten.
+Für den Versand nutze ich den Dienst Formspree (Formspree, Inc., USA, Kontakt: team@formspree.io). Formspree empfängt die Rückmeldung, verarbeitet dabei technisch bedingt deine IP-Adresse, speichert die Meldung und leitet sie per E-Mail an mich weiter. Dabei werden Daten in die USA übermittelt, wo unter Umständen kein mit der EU vergleichbares Datenschutzniveau besteht. Formspree gibt an, bei Übermittlungen aus Europa für einen angemessenen Schutz der Daten zu sorgen. Für die Verarbeitung dort gelten die Bedingungen von Formspree. Wenn du das nicht möchtest, schick mir dein Feedback einfach per E-Mail an die oben genannte Adresse. Details: [Datenschutzerklärung von Formspree](https://formspree.io/legal/privacy-policy/). Die weitergeleitete Meldung landet in meinem E-Mail-Postfach bei Google (siehe „E-Mail-Postfach“).
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt darin, DivRebound anhand deiner Rückmeldungen zu verbessern und dir bei Rückfragen antworten zu können. Die E-Mail-Adresse nutze ich nur für Rückfragen zu deinem Feedback. Rückmeldungen lösche ich, sobald sie bearbeitet sind, spätestens nach 12 Monaten, sowohl in meinem Postfach als auch bei Formspree.
 
 ## Kontakt per E-Mail
 
@@ -69,4 +73,4 @@ Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art
 
 ## Stand
 
-Diese Datenschutzerklärung hat den Stand November 2026. Ändert sich DivRebound so, dass andere Daten verarbeitet werden, passe ich sie an.
+Diese Datenschutzerklärung hat den Stand Dezember 2026. Ändert sich DivRebound so, dass andere Daten verarbeitet werden, passe ich sie an.

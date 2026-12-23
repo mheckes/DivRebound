@@ -31,7 +31,7 @@ function screenContext() {
   const title = titleEl?.textContent.trim() ?? "";
   const crumb = document.querySelector("#content-root .content-breadcrumb")?.textContent ?? "";
   // Fall-ID aus der Route entfernen - sagt dem Entwickler nichts und gehört dem Nutzer.
-  const route = window.location.hash.replace(/^(#\/(?:dk|ch|it))\/[^/]+\//, "$1/:fall/");
+  const route = window.location.hash.replace(/^(#\/(?:dk|ch|it|se))\/[^/]+\//, "$1/:fall/");
   return {
     screen: [title, crumb.replace(/Feedback zu diesem Schritt/, "").replace(/\s+/g, " ").trim()]
       .filter(Boolean)
@@ -66,7 +66,7 @@ export function openFeedbackModal({ quote = "" } = {}) {
       <p class="dr-modal-hint">Danke fürs Testen! Bildschirm, Version des Assistenten und Browserinformation werden automatisch mitgeschickt. Nicht gesendet werden deine persönlichen Daten, Finanz- und Steuerdaten.</p>
       <details class="feedback-privacy">
         <summary>Datenschutzhinweis</summary>
-        <p>Dein Feedback wird über den Dienst Formspree (USA) übermittelt und per E-Mail an den Betreiber von DivRebound weitergeleitet. Formspree speichert die Meldung bis zu 30 Tage.</p>
+        <p>Dein Feedback wird über den Dienst Formspree (USA) übermittelt und per E-Mail an den Betreiber von DivRebound weitergeleitet. Formspree speichert die Meldung, bis sie dort gelöscht wird. Das geschieht nach der Bearbeitung, spätestens nach 12 Monaten.</p>
       </details>
 
       <div class="feedback-context">📍 ${esc(ctx.screen || ctx.route || "Startseite")}</div>
